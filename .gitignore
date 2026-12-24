@@ -1,8 +1,76 @@
+# ===== node_modules：專案型檔案（相依套件目錄） =====
 node_modules/
-build/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# ===== dist：專案自動生成檔案（建置產出與快取） =====
 dist/
+dist-ssr/
+build/
+.vite/
+.cache/
+.parcel-cache/
+.eslintcache
+.turbo/
+*.tsbuildinfo
+
+# ===== 測試與覆蓋率報告 =====
 coverage/
-.DS_Store
-*.log
-.env*
+playwright-report/
+test-results/
+
+# ===== env：資料庫隱私資訊（帳密 / API key / 憑證） =====
+.env
+.env.*
+.env*.local
 !.env.example
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+.npmrc
+secrets/
+credentials*.json
+*service-account*.json
+
+# ===== logs：日誌類型檔案與暫存檔 =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ===== 作業系統產生檔案 =====
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== 編輯器與 IDE 設定 =====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.local
