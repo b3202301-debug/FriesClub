@@ -1,0 +1,6 @@
+{
+  "name": "FriesClub",
+  "description": "專為薯條同好打造的美食分享社群：探索酥脆好店、評分沾醬組合、參與口味投票與記錄你的薯條檔案。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

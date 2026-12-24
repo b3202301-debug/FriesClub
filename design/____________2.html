@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FriesClub — 我的 · 薯條收藏檔案</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8ff1512fd23f500a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'fry-gold': '#FFC72C',
+        'warm-orange': '#FF7A1A',
+        'ketchup-red': '#D92B1C',
+        'success': '#2E7D32',
+        'warning': '#B58A00',
+        'light-primary': '#B40703',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D92B1C',
+        'light-on-primary-container': '#FFF5F3',
+        'light-secondary': '#775A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFC72C',
+        'light-on-secondary-container': '#3F2E00',
+        'light-tertiary': '#934000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B95300',
+        'light-on-tertiary-container': '#FFF5F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFDF7',
+        'light-on-background': '#281715',
+        'light-surface': '#FFFDF7',
+        'light-surface-dim': '#F5E8D3',
+        'light-surface-bright': '#FFFDF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF7E8',
+        'light-surface-container': '#FFEFD2',
+        'light-surface-container-high': '#FFE5B8',
+        'light-surface-container-highest': '#F7D9A4',
+        'light-on-surface': '#281715',
+        'light-surface-variant': '#FFEFD2',
+        'light-on-surface-variant': '#5C403B',
+        'light-outline': '#916F6A',
+        'light-outline-variant': '#E6D2B5',
+        'light-inverse-surface': '#3F2C29',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4A8',
+        'dark-primary': '#FFB4A8',
+        'dark-on-primary': '#690000',
+        'dark-primary-container': '#D92B1C',
+        'dark-on-primary-container': '#FFF5F3',
+        'dark-secondary': '#FFC72C',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#E0AC00',
+        'dark-on-secondary-container': '#3F2E00',
+        'dark-tertiary': '#FFB68E',
+        'dark-on-tertiary': '#542200',
+        'dark-tertiary-container': '#B95300',
+        'dark-on-tertiary-container': '#FFF5F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1F0F0D',
+        'dark-on-background': '#FBDBD6',
+        'dark-surface': '#1F0F0D',
+        'dark-surface-dim': '#1F0F0D',
+        'dark-surface-bright': '#483431',
+        'dark-surface-container-lowest': '#190A08',
+        'dark-surface-container-low': '#281715',
+        'dark-surface-container': '#2C1B18',
+        'dark-surface-container-high': '#382522',
+        'dark-surface-container-highest': '#44302D',
+        'dark-on-surface': '#FBDBD6',
+        'dark-surface-variant': '#5C403B',
+        'dark-on-surface-variant': '#E5BDB7',
+        'dark-outline': '#AC8883',
+        'dark-outline-variant': '#5C403B',
+        'dark-inverse-surface': '#FBDBD6',
+        'dark-inverse-on-surface': '#3F2C29',
+        'dark-inverse-primary': '#BD1209',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;family=Capriola&amp;family=Sono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-light-secondary-container border border-light-outline-variant overflow-hidden flex items-center justify-center shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcye3KECUORKYcwmMW7smiPHoIIV6v_KlAkfD5Ksz4lNQ0CgQVp6d3T_hqxbgxjuBs1LbpvJf1veYInBp04LJYEsTxSovrREHcIu0r630A_puxfC0-9vOkdbNVoP04QxFKZvKBsnBa3VZvu1YbsuXLv1T76JAWPnzVgeYpfTmHDmHRrgKrtyvUItXQhgqsI9j3-LW_NYC7XKmMtI0mujEz0G9MNyr_KkM1cmdNTjoMOXPNnOu8jjaeCrSSzBSG" alt="FriesClub 吉祥物" class="w-full h-full object-cover" data-stitch-original-src="332d11b3152d67eb===../../images/mascot_fries_sticker.jpg">
+        </div>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tracking-wide">FriesClub</span>
+      </div>
+      <a href="../upload-fries/UploadFries.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_a_photo</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">上傳薯條</span>
+      </a>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl px-gutter-lg pt-gutter-lg">
+
+      <!-- Profile Hero Card -->
+      <section class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg shadow-sm">
+        <div class="flex items-center gap-gutter-lg">
+          <button type="button" data-component-id="avatar-editable" data-component-type="avatar" data-component-variant="editable" aria-label="更換個人頭像" class="relative w-20 h-20 rounded-full border-4 border-light-secondary-container bg-light-surface-container shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5fCwgltGM1CO2IBt_2hZmnIYkz6G491_5wF3kvmAXqmkJJAJqYHGcNVMwiWFF82dn0QvJD0olQc9pxMZ5NS5sJnGc2ZtrupwEEC4pUD-OfE9ifCW5VdNw5xaPpnPJgs6bPYZVukYowfZI-HdLOVW3RVsWekjggNWHL6HOxfGlChAM-nGJFKwSUFv6i2rqKo-92aXyyoxzB9HC-IWY6qJ5UgMKRphV67H_T61Ef4IGTpVI8Jtuvw" alt="小薯條 Mia 個人頭像" class="w-full h-full object-cover rounded-full" data-stitch-original-src="235e10331d9d1112===../../images/avatar_user_1.jpg">
+            <span class="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center border-2 border-light-surface shadow-sm" aria-hidden="true">
+              <span class="material-symbols-outlined text-label-md">edit</span>
+            </span>
+          </button>
+
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">小薯條 Mia</h1>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">@mia_loves_fries</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">每天都要吃一份金黃酥脆的薯條！台北踩點中</p>
+          </div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-md border-t border-light-outline-variant text-center">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">24</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">發布照片</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">1,280</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">獲得按讚</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">18</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">收藏店家</span>
+          </div>
+        </div>
+
+        <button type="button" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">編輯個人資料與偏好</span>
+        </button>
+      </section>
+
+      <!-- Favorite Fries & Sauce Preferences -->
+      <section class="bg-light-surface-container-low rounded-xl border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">我的最愛薯條與沾醬</h2>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">已設定</span>
+        </div>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md">經典細薯條</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md">帶皮薯條</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary font-body text-label-md">番茄醬</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary font-body text-label-md">蜂蜜芥末醬</span>
+        </div>
+      </section>
+
+      <!-- Profile Content Tabs -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="grid grid-cols-3 p-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant gap-gutter-xs" role="tablist">
+          <button type="button" role="tab" aria-selected="true" onclick="switchProfileTab(&#39;posts&#39;, this)" class="profile-tab py-gutter-sm rounded-full bg-light-primary text-light-on-primary text-center">
+            <span data-design-text-token="label-md" class="font-body text-label-md">我的貼文</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" onclick="switchProfileTab(&#39;saved&#39;, this)" class="profile-tab py-gutter-sm rounded-full bg-transparent text-light-on-surface-variant text-center">
+            <span data-design-text-token="label-md" class="font-body text-label-md">我的收藏</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" onclick="switchProfileTab(&#39;ratings&#39;, this)" class="profile-tab py-gutter-sm rounded-full bg-transparent text-light-on-surface-variant text-center">
+            <span data-design-text-token="label-md" class="font-body text-label-md">評分紀錄</span>
+          </button>
+        </div>
+
+        <!-- Tab 1: My Posts Grid -->
+        <div id="tab-posts" class="grid grid-cols-2 gap-gutter-md">
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1OLZ3BeBYu58z5JRUIQhzrXqD9z29Stt-G30E_B11HYf_Rfdv1KKXjDw5aPbJW8vLY8RO331OdKrx2_ChCnHXIQVzIUEKrSREi9Nw5dV-22aVyq6QAbuvAW-3rdN7ZeE28l9bq5u6oJQXTXtDmg82AKEqs_Uf4V-0Mc-vJhY4NGwLveVVCc86hfUi3Xi_kmv2_eAd-SQdTiGsKw8Km9FSKy6umkKTAZxOsyjjSlJC90ir68aDqxhRXM8L" alt="Golden Bite 經典細薯" class="w-full h-36 object-cover" data-stitch-original-src="7f5b411229c8a343===../../images/fries_hero_classic.jpg">
+            <div class="p-gutter-sm flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Golden Bite</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary tabular-nums">142 ♥</span>
+            </div>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnlCvlci53d_sbNMLX6rpDagIDT6FOAcVDaNCYUszxp6ebBfk7xK4HulgGj8yvGAXu0keHoW6X8wetiM_i1CHu96d7tt1ZwUpWg6mR47g1CoM4YgbNxL3UnrHNAHd1_n3TO2IJlJIaN1nfQUU2kdmDMF8Bf02H7PIw3bvaJKfhTN2CmsGMM0SwqsA-DCOl0eyoGaDrtmgXzbXOk_8gt8srPUiIdf3_UC_ss10hlHMKA0rIQ8gtJuSC8giThCgA" alt="Frite House 松露薯格" class="w-full h-36 object-cover" data-stitch-original-src="cb88e552f7d2ddd1===../../images/fries_truffle_waffle.jpg">
+            <div class="p-gutter-sm flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Frite House</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary tabular-nums">96 ♥</span>
+            </div>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8uPUllbuLXutMSfv5J1ZtdnIOK2vyg0SF1Et7Z_YXA9s7PI7D1SwtlB3gv8FpuGtMDGihNs2d3vJpc-gWijKrRfbR-lssriRsXT7hdv4fcDTvTgvTx07604UndgRO3AcJPvzc8QS6oG5iTPNAAykgv5pLpNaYmcAjK1QdOhAGHAf4NJguVmKbLr7pZWtPpor5MAHL-W2G9fOfpc-o7m_6DufI8D5_08bziFBzdA1NxygHrxMgtcAHfzkAzQ" alt="Rustic Potato 帶皮薯" class="w-full h-36 object-cover" data-stitch-original-src="805e0143b3cf9fd3===../../images/fries_skin_on_herb.jpg">
+            <div class="p-gutter-sm flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Rustic Potato</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary tabular-nums">88 ♥</span>
+            </div>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPSPTyunEXY6u1EP6IKViwcmqTl5-WEBq1ueiArUzTxxhoDJiSZUKff5sF1p3bktYau_Vf119utNe1rYyxO6TtvCH94lRE0Lv9YmbuMB_fb9Z6Gmx4OwaO1I9Wvl-bxmnM9nXFkqZJ59y3xn6z8QJiHKJaOUsDMH9vxHeASG0_GueT_9U1isRpfkQF4rMaM8FvONqprJtHvUS7bV3re0g9sePtrHOe1gNsFviL39unIS3GuHXXwppHGzak" alt="Curly Pop 捲捲薯" class="w-full h-36 object-cover" data-stitch-original-src="5a8827f682129c84===../../images/fries_curly_sweet.jpg">
+            <div class="p-gutter-sm flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Curly Pop</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary tabular-nums">114 ♥</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Saved Shops & Photos (hidden by default) -->
+        <div id="tab-saved" class="hidden flex flex-col gap-gutter-md">
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1OLZ3BeBYu58z5JRUIQhzrXqD9z29Stt-G30E_B11HYf_Rfdv1KKXjDw5aPbJW8vLY8RO331OdKrx2_ChCnHXIQVzIUEKrSREi9Nw5dV-22aVyq6QAbuvAW-3rdN7ZeE28l9bq5u6oJQXTXtDmg82AKEqs_Uf4V-0Mc-vJhY4NGwLveVVCc86hfUi3Xi_kmv2_eAd-SQdTiGsKw8Km9FSKy6umkKTAZxOsyjjSlJC90ir68aDqxhRXM8L" alt="Golden Bite 台北信義店" class="w-16 h-16 rounded-lg object-cover shrink-0" data-stitch-original-src="7f5b411229c8a343===../../images/fries_hero_classic.jpg">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Golden Bite 台北信義店</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">經典細薯條 · NT$95</span>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAv0kty1-eUlOZRMN0fukYbNw3JgPfMrKRwCsa843Dc_EMMQmJSM1rvMwVFHP9ARxwTBy3t17QMtY1oljpK16f_rqkb9VJudLNyJyenCh3AFKmExLaYvPKcU-NxLCHjfrmr2Q4rNLYxul0FhzTVJcCU2Fho334IMeu6hlXlMMeWg-Q18Sb3QpD6-TD8oeMWq_DN0PhPzvozSwp5HgBSW_xR1f2BC6Y64AiEmM6u6RDVvoqXFkdtNKkgWNiTklo" alt="Burger Lab 東區店" class="w-16 h-16 rounded-lg object-cover shrink-0" data-stitch-original-src="8fe6c1450a85e171===../../images/fries_loaded_cheese.jpg">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Burger Lab 東區店</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">起司波浪薯條 · NT$120</span>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+          </div>
+        </div>
+
+        <!-- Tab 3: Rating History (hidden by default) -->
+        <div id="tab-ratings" class="hidden flex flex-col gap-gutter-md">
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-md flex items-center justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Golden Bite 經典細薯條</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">2026/12/08 · 搭配番茄醬</span>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md tabular-nums">5.0 ★</span>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-md flex items-center justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Frite House 松露薯格格</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">2026/12/05 · 松露美乃滋</span>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md tabular-nums">4.8 ★</span>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Fixed 5-Tab Bottom Navigation Bar -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-40 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-sm shadow-md">
+      <div class="grid grid-cols-5 items-end">
+        <a href="../home-feed/HomeFeed.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">首頁</span>
+        </a>
+        <a href="../explore-fries/ExploreFries.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">explore</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">探索</span>
+        </a>
+        <a href="../upload-fries/UploadFries.html" class="flex flex-col items-center justify-center gap-gutter-xs -mt-5 text-light-primary">
+          <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary shadow-md border-4 border-light-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add_a_photo</span>
+          </span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">上傳</span>
+        </a>
+        <a href="../community-forum/CommunityForum.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">forum</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">交流</span>
+        </a>
+        <a href="../my-profile/MyProfile.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">我的</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function switchProfileTab(tabId, btn) {
+      document.querySelectorAll('.profile-tab').forEach(function(el) {
+        el.setAttribute('aria-selected', 'false');
+        el.classList.remove('bg-light-primary', 'text-light-on-primary');
+        el.classList.add('bg-transparent', 'text-light-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.remove('bg-transparent', 'text-light-on-surface-variant');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+
+      ['posts', 'saved', 'ratings'].forEach(function(id) {
+        var panel = document.getElementById('tab-' + id);
+        if (id === tabId) {
+          panel.classList.remove('hidden');
+        } else {
+          panel.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FriesClub — 上傳 · 分享薯條照片</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8ff1512fd23f500a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'fry-gold': '#FFC72C',
+        'warm-orange': '#FF7A1A',
+        'ketchup-red': '#D92B1C',
+        'success': '#2E7D32',
+        'warning': '#B58A00',
+        'light-primary': '#B40703',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D92B1C',
+        'light-on-primary-container': '#FFF5F3',
+        'light-secondary': '#775A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFC72C',
+        'light-on-secondary-container': '#3F2E00',
+        'light-tertiary': '#934000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B95300',
+        'light-on-tertiary-container': '#FFF5F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFDF7',
+        'light-on-background': '#281715',
+        'light-surface': '#FFFDF7',
+        'light-surface-dim': '#F5E8D3',
+        'light-surface-bright': '#FFFDF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF7E8',
+        'light-surface-container': '#FFEFD2',
+        'light-surface-container-high': '#FFE5B8',
+        'light-surface-container-highest': '#F7D9A4',
+        'light-on-surface': '#281715',
+        'light-surface-variant': '#FFEFD2',
+        'light-on-surface-variant': '#5C403B',
+        'light-outline': '#916F6A',
+        'light-outline-variant': '#E6D2B5',
+        'light-inverse-surface': '#3F2C29',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4A8',
+        'dark-primary': '#FFB4A8',
+        'dark-on-primary': '#690000',
+        'dark-primary-container': '#D92B1C',
+        'dark-on-primary-container': '#FFF5F3',
+        'dark-secondary': '#FFC72C',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#E0AC00',
+        'dark-on-secondary-container': '#3F2E00',
+        'dark-tertiary': '#FFB68E',
+        'dark-on-tertiary': '#542200',
+        'dark-tertiary-container': '#B95300',
+        'dark-on-tertiary-container': '#FFF5F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1F0F0D',
+        'dark-on-background': '#FBDBD6',
+        'dark-surface': '#1F0F0D',
+        'dark-surface-dim': '#1F0F0D',
+        'dark-surface-bright': '#483431',
+        'dark-surface-container-lowest': '#190A08',
+        'dark-surface-container-low': '#281715',
+        'dark-surface-container': '#2C1B18',
+        'dark-surface-container-high': '#382522',
+        'dark-surface-container-highest': '#44302D',
+        'dark-on-surface': '#FBDBD6',
+        'dark-surface-variant': '#5C403B',
+        'dark-on-surface-variant': '#E5BDB7',
+        'dark-outline': '#AC8883',
+        'dark-outline-variant': '#5C403B',
+        'dark-inverse-surface': '#FBDBD6',
+        'dark-inverse-on-surface': '#3F2C29',
+        'dark-inverse-primary': '#BD1209',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;family=Capriola&amp;family=Sono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-light-secondary-container border border-light-outline-variant overflow-hidden flex items-center justify-center shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcye3KECUORKYcwmMW7smiPHoIIV6v_KlAkfD5Ksz4lNQ0CgQVp6d3T_hqxbgxjuBs1LbpvJf1veYInBp04LJYEsTxSovrREHcIu0r630A_puxfC0-9vOkdbNVoP04QxFKZvKBsnBa3VZvu1YbsuXLv1T76JAWPnzVgeYpfTmHDmHRrgKrtyvUItXQhgqsI9j3-LW_NYC7XKmMtI0mujEz0G9MNyr_KkM1cmdNTjoMOXPNnOu8jjaeCrSSzBSG" alt="FriesClub 吉祥物" class="w-full h-full object-cover" data-stitch-original-src="332d11b3152d67eb===../../images/mascot_fries_sticker.jpg">
+        </div>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tracking-wide">FriesClub</span>
+      </div>
+      <a href="../upload-fries/UploadFries.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_a_photo</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">上傳薯條</span>
+      </a>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl px-gutter-lg pt-gutter-lg">
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">分享你的薯條瞬間</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">選張誘人照片、標記種類與沾醬，快速發布給大家！</p>
+      </div>
+
+      <!-- Photo Upload & Preview Card -->
+      <section class="bg-light-surface-container-low rounded-xl border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="relative rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8uPUllbuLXutMSfv5J1ZtdnIOK2vyg0SF1Et7Z_YXA9s7PI7D1SwtlB3gv8FpuGtMDGihNs2d3vJpc-gWijKrRfbR-lssriRsXT7hdv4fcDTvTgvTx07604UndgRO3AcJPvzc8QS6oG5iTPNAAykgv5pLpNaYmcAjK1QdOhAGHAf4NJguVmKbLr7pZWtPpor5MAHL-W2G9fOfpc-o7m_6DufI8D5_08bziFBzdA1NxygHrxMgtcAHfzkAzQ" alt="預覽上傳的帶皮迷迭香薯條照片" class="w-full h-52 object-cover" data-stitch-original-src="805e0143b3cf9fd3===../../images/fries_skin_on_herb.jpg">
+          <span class="absolute top-3 right-3 px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md shadow-sm">
+            已選取照片
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">拍攝薯條</span>
+          </button>
+          <button type="button" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">從相簿選擇</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Shop & Fries Name + Review -->
+      <section class="flex flex-col gap-gutter-lg">
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">薯條名稱或店家名稱</span>
+          <input type="text" value="Rustic Potato 大安店 · 迷迭香帶皮厚薯" placeholder="例如：Golden Bite 經典細薯條" class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-lg py-gutter-md text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <label data-component-id="input-field-textarea" data-component-type="input-field" data-component-variant="textarea" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">薯條心得與口感描述</span>
+          <textarea rows="3" placeholder="分享酥脆度、馬鈴薯香氣或排隊小撇步..." class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-lg py-gutter-md text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">帶皮厚切吃起來超有馬鈴薯甜味，外皮酥香帶有淡淡迷迭香氣，沾蜂蜜芥末醬剛剛好！</textarea>
+        </label>
+      </section>
+
+      <!-- Fries Type Tags -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">選擇薯條類型</span>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">經典細薯條</span>
+          </button>
+          <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">美式粗薯條</span>
+          </button>
+          <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">波浪薯條</span>
+          </button>
+          <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">薯格格</span>
+          </button>
+          <button type="button" onclick="toggleChip(this)" aria-pressed="true" class="px-gutter-lg py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">帶皮薯條</span>
+          </button>
+          <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">起司薯條</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Sauce Selection -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">搭配醬料（可複選）</span>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">番茄醬</span>
+          </button>
+          <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">起司醬</span>
+          </button>
+          <button type="button" onclick="toggleChip(this)" aria-pressed="true" class="px-gutter-lg py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">蜂蜜芥末醬</span>
+          </button>
+          <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-body text-label-md">松露美乃滋</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 1-5 Star Rating -->
+      <section class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg flex items-center justify-between">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">美味評分</span>
+          <span id="rating-text" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant tabular-nums">5 顆星 · 酥脆滿分！</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs" role="radiogroup" aria-label="薯條評分">
+          <button type="button" onclick="setRating(1)" aria-label="1 顆星" class="star-btn text-light-secondary"><span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          <button type="button" onclick="setRating(2)" aria-label="2 顆星" class="star-btn text-light-secondary"><span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          <button type="button" onclick="setRating(3)" aria-label="3 顆星" class="star-btn text-light-secondary"><span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          <button type="button" onclick="setRating(4)" aria-label="4 顆星" class="star-btn text-light-secondary"><span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          <button type="button" onclick="setRating(5)" aria-label="5 顆星" class="star-btn text-light-secondary"><span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+        </div>
+      </section>
+
+      <!-- Publish Primary Button -->
+      <button type="button" onclick="publishPost(this)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-lg rounded-full bg-light-primary text-light-on-primary shadow-md hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+        <span data-design-text-token="label-lg" class="font-body text-label-lg">發布貼文</span>
+      </button>
+
+    </main>
+
+    <!-- Fixed 5-Tab Bottom Navigation Bar -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-40 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-sm shadow-md">
+      <div class="grid grid-cols-5 items-end">
+        <a href="../home-feed/HomeFeed.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">首頁</span>
+        </a>
+        <a href="../explore-fries/ExploreFries.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">explore</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">探索</span>
+        </a>
+        <a href="../upload-fries/UploadFries.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs -mt-5 text-light-primary">
+          <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary shadow-md border-4 border-light-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">add_a_photo</span>
+          </span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">上傳</span>
+        </a>
+        <a href="../community-forum/CommunityForum.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">forum</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">交流</span>
+        </a>
+        <a href="../my-profile/MyProfile.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">我的</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function toggleChip(btn) {
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if (pressed) {
+        btn.setAttribute('aria-pressed', 'false');
+        btn.classList.remove('bg-light-secondary-container', 'text-light-on-secondary-container', 'border-light-secondary');
+        btn.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+      } else {
+        btn.setAttribute('aria-pressed', 'true');
+        btn.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+        btn.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container', 'border-light-secondary');
+      }
+    }
+
+    var ratingLabels = {
+      1: '1 顆星 · 還可以更好',
+      2: '2 顆星 · 普通解饞',
+      3: '3 顆星 · 表現不錯',
+      4: '4 顆星 · 推薦必吃！',
+      5: '5 顆星 · 酥脆滿分！'
+    };
+
+    function setRating(score) {
+      var buttons = document.querySelectorAll('.star-btn');
+      buttons.forEach(function(btn, idx) {
+        var icon = btn.querySelector('.material-symbols-outlined');
+        if (idx < score) {
+          btn.classList.remove('text-light-outline-variant');
+          btn.classList.add('text-light-secondary');
+          icon.style.fontVariationSettings = "'FILL' 1";
+        } else {
+          btn.classList.remove('text-light-secondary');
+          btn.classList.add('text-light-outline-variant');
+          icon.style.fontVariationSettings = "'FILL' 0";
+        }
+      });
+      document.getElementById('rating-text').textContent = ratingLabels[score];
+    }
+
+    function publishPost(btn) {
+      var span = btn.querySelector('span[data-design-text-token]');
+      span.textContent = '已成功發布！';
+      btn.classList.remove('bg-light-primary');
+      btn.classList.add('bg-success');
+    }
+  </script>
+
+
+</body></html>
